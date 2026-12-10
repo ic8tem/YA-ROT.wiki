@@ -1,6 +1,6 @@
 # CALL3.TXT
 
-![Impostazioni, dati](immagini/19-impostazioni-dati.png)
+![Impostazioni, dati](immagini/20-impostazioni-dati.png)
 
 CALL3.TXT links callsigns to locators. YA-ROT uses it in the search and for stations chosen in FT8 programs.
 

@@ -1,6 +1,6 @@
 # CALL3.TXT
 
-![Impostazioni, dati](immagini/19-impostazioni-dati.png)
+![Impostazioni, dati](immagini/20-impostazioni-dati.png)
 
 Die CALL3.TXT ordnet Rufzeichen Locatoren zu. YA-ROT nutzt sie bei der Suche und für die in FT8-Programmen gewählten Stationen.
 
