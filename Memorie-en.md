@@ -39,5 +39,9 @@ While typing in a field only Esc and F1 work.
 - On the large map the text grows with the window; **Memories and more** adds a factor from 0.7 to 2.5.
 - The **vertical strip** is adjustable like the horizontal one: width from the inner edge, height from the bottom edge, position by dragging the header (it snaps near the right and left edges).
 
+## Memories from the window
+
+The «★ +» button (on the map and strips) adds a memory with the point chosen on the map or, if there is none, the current azimuth. Right-click a memory: «Remove memory».
+
 
 [[Home|Home-en]] · 🇮🇹 [[Italiano|Memorie]]

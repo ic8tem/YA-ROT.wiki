@@ -19,5 +19,9 @@ Ein Doppelklick auf eine Dekodierung in WSJT-X, JTDX, NBMODES-IC8TEM oder MSHV s
 
 Der UDP-Empfang auf Port 2237 ist standardmäßig aus, um anderen Programmen keine Pakete wegzunehmen; mit einer Multicast-Adresse wie 224.0.0.1 lässt sich der Port teilen. Mit **«Befehle annehmen»** aus zeigt YA-ROT an, was ankommt, bewegt die Antenne aber nicht.
 
+## Externe Steuerung über rotctld (Hamlib)
+
+YA-ROT arbeitet als rotctld-Server auf TCP-Port 4533 (Einstellungen › UDP und FT8): Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG und andere Hamlib-Programme lesen die Position und steuern den Rotor, egal welcher es ist. In Gpredict: Edit › Preferences › Interfaces › Rotators, Host localhost, Port 4533. Befehle: p, P az el, S, K, M, _, \dump_state. Standardmäßig nur von diesem PC; es gibt eine Option für das lokale Netz. Ist der Rotor selbst ein rotctld auf Port 4533 dieses PCs, nimmt YA-ROT 4534.
+
 
 [[Home|Home-de]] · 🇮🇹 [[Italiano|Altri-programmi]]

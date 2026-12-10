@@ -22,5 +22,9 @@ You need the .NET 8 SDK.
 - Windows: `compila.bat`, or `avvia.bat` which builds on first start. For Windows 7: `compila_win7.bat`.
 - Linux, Raspberry, Mac: `./compila.sh`.
 
+## Automatic update
+
+YA-ROT checks for a new version every 5 minutes. After installing it closes and reopens by itself (Windows, Linux and Mac), waiting for the old copy to finish, parking included.
+
 
 [[Home|Home-en]] · 🇮🇹 [[Italiano|Installazione]]

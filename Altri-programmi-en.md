@@ -29,5 +29,9 @@ UDP listening on port 2237 is off by default, so as not to take packets away fro
 
 With **"Accept commands"** off, YA-ROT shows what arrives but does not move the antenna.
 
+## External control via rotctld (Hamlib)
+
+YA-ROT acts as a rotctld server on TCP port 4533 (Settings › UDP and FT8): Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG and other Hamlib programs read the position and command the rotator, whatever it is. In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost, port 4533. Commands: p, P az el, S, K, M, _, \dump_state. By default it accepts only this PC; there is an option for the local network. If the rotator itself is a rotctld on port 4533 of this PC, YA-ROT uses 4534.
+
 
 [[Home|Home-en]] · 🇮🇹 [[Italiano|Altri-programmi]]
