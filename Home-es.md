@@ -1,0 +1,27 @@
+# YA-ROT (Español)
+
+<img src="immagini/ya-rot.png" width="64" align="right">
+
+Control del rotor de antena con mapa azimutal, de Costantino IC8TEM. Barras compactas para pantallas pequeñas, reloj azimutal pulsable, hasta 4 antenas en un rotor, zonas de apuntamiento, Luna, Sol, satélites, AirScout y programas FT8, KC2G y óvalo auroral, placa de relés KMTronic/Modbus, ayuda integrada exportable a PDF, 37 idiomas.
+
+![](immagini/06-striscia-orizzontale.png)
+
+![](immagini/01-mappa-continentale.png)
+
+1. [[Primer inicio|Primo-avvio-es]]
+2. [[Barras y módulos|Strisce-es]]
+3. [[El mapa|Mappa-es]]
+4. [[Zonas de apuntamiento|Zone-es]]
+5. [[Antenas en el rotor|Antenne-es]]
+6. [[Rotores|Rotori-es]]
+7. [[Límites, overlap y horizonte|Limiti-e-overlap-es]]
+8. [[Seguimiento: Luna, Sol, satélites, radiofuentes|Inseguimento-es]]
+9. [[Propagación|Propagazione-es]]
+10. [[Otros programas: AirScout, FT8, logs|Altri-programmi-es]]
+11. [[Placa de relés|Rele-es]]
+12. [[Ayuda y manual PDF|Aiuto-es]]
+13. [[CALL3.TXT|CALL3.TXT-es]]
+14. [[Datos y archivos|Dati-e-file-es]]
+15. [[Instalación|Installazione-es]]
+
+⬇️ [Descargar](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]
