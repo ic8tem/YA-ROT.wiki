@@ -26,4 +26,11 @@ Control del rotor de antena con mapa azimutal, de Costantino IC8TEM. Barras comp
 16. [[Datos y archivos|Dati-e-file-es]]
 17. [[Instalación|Installazione-es]]
 
+## Agradecimientos
+
+- IU6PPX Cristian y IC8FAX Giacobbe por la idea y la petición del programa.
+- IK7FPV Pino y IK7IMK Nicola por las primeras pruebas.
+- IU5HIU Simona por las pruebas en Linux.
+
+
 ⬇️ [Descargar](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]

@@ -26,4 +26,11 @@ Rotorsteuerung mit azimutaler Karte, von Costantino IC8TEM. Kompakte Leisten fü
 16. [[Daten und Dateien|Dati-e-file-de]]
 17. [[Installation|Installazione-de]]
 
+## Dank
+
+- IU6PPX Cristian und IC8FAX Giacobbe für die Idee und den Wunsch nach dem Programm.
+- IK7FPV Pino und IK7IMK Nicola für die allerersten Tests.
+- IU5HIU Simona für die Tests unter Linux.
+
+
 ⬇️ [Herunterladen](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]

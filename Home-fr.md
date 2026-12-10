@@ -26,4 +26,11 @@ Commande de rotor d'antenne avec carte azimutale, par Costantino IC8TEM. Bandeau
 16. [[Données et fichiers|Dati-e-file-fr]]
 17. [[Installation|Installazione-fr]]
 
+## Remerciements
+
+- IU6PPX Cristian et IC8FAX Giacobbe pour l'idée et la demande du programme.
+- IK7FPV Pino et IK7IMK Nicola pour les tout premiers tests.
+- IU5HIU Simona pour les essais sous Linux.
+
+
 ⬇️ [Télécharger](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]
