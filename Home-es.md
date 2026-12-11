@@ -29,8 +29,8 @@ Control del rotor de antena con mapa azimutal, de Costantino IC8TEM. Barras comp
 ## Agradecimientos
 
 - IU6PPX Cristian y IC8FAX Giacobbe por la idea y la petición del programa.
-- IK7FPV Pino y IK7IMK Nicola por las primeras pruebas.
-- IU5HIU Simona por las pruebas en Linux.
+- IK7FPV Giuseppe (Pino) y IK7IMK Nicola por las primeras pruebas y por su ayuda.
+- IU5HIU Simona por las pruebas en Linux y por su ayuda: gracias a ella, YA-ROT tiene la lista de puertos serie que se actualiza sola, el host y el puerto de rotctld en la primera configuración, las opciones de línea de comandos (--help, --version, --view-cfg, --force-setup), el aviso cuando los ajustes no se pueden guardar y la prueba automática con clics reales del ratón.
 
 
 ⬇️ [Descargar](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]

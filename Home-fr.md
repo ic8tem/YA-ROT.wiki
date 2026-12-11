@@ -29,8 +29,8 @@ Commande de rotor d'antenne avec carte azimutale, par Costantino IC8TEM. Bandeau
 ## Remerciements
 
 - IU6PPX Cristian et IC8FAX Giacobbe pour l'idée et la demande du programme.
-- IK7FPV Pino et IK7IMK Nicola pour les tout premiers tests.
-- IU5HIU Simona pour les essais sous Linux.
+- IK7FPV Giuseppe (Pino) et IK7IMK Nicola pour les tout premiers tests et pour leur aide.
+- IU5HIU Simona pour les essais sous Linux et pour son aide : grâce à elle, YA-ROT a la liste des ports série qui se met à jour seule, l'hôte et le port rotctld dans la première configuration, les options de ligne de commande (--help, --version, --view-cfg, --force-setup), l'avertissement quand les réglages ne peuvent pas être enregistrés et le test automatique avec de vrais clics de souris.
 
 
 ⬇️ [Télécharger](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]

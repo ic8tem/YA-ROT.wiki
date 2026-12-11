@@ -29,8 +29,8 @@ Antenna rotator control with an azimuthal map, by Costantino IC8TEM. Compact str
 ## Thanks
 
 - IU6PPX Cristian and IC8FAX Giacobbe for the idea and for asking for the program.
-- IK7FPV Pino and IK7IMK Nicola for the very first tests.
-- IU5HIU Simona for testing on Linux.
+- IK7FPV Giuseppe (Pino) and IK7IMK Nicola for the very first tests and for their help.
+- IU5HIU Simona for testing on Linux and for her help: thanks to her, YA-ROT got the self-refreshing serial port list, rotctld host and port in the first setup, the command-line options (--help, --version, --view-cfg, --force-setup), the warning when settings cannot be saved and the automatic test with real mouse clicks.
 
 
 ⬇️ [Download](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]
