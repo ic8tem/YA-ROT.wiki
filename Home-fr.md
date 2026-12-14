@@ -33,4 +33,6 @@ Commande de rotor d'antenne avec carte azimutale, par Costantino IC8TEM. Bandeau
 - IU5HIU Simona pour les essais sous Linux et pour son aide : grâce à elle, YA-ROT a la liste des ports série qui se met à jour seule, l'hôte et le port rotctld dans la première configuration, les options de ligne de commande (--help, --version, --view-cfg, --force-setup), l'avertissement quand les réglages ne peuvent pas être enregistrés et le test automatique avec de vrais clics de souris.
 
 
+📄 PDF: [Raspberry Pi server](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino / ESP32](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
+
 ⬇️ [Télécharger](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]

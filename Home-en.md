@@ -33,4 +33,6 @@ Antenna rotator control with an azimuthal map, by Costantino IC8TEM. Compact str
 - IU5HIU Simona for testing on Linux and for her help: thanks to her, YA-ROT got the self-refreshing serial port list, rotctld host and port in the first setup, the command-line options (--help, --version, --view-cfg, --force-setup), the warning when settings cannot be saved and the automatic test with real mouse clicks.
 
 
+📄 PDF: [Raspberry Pi server](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino / ESP32](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
+
 ⬇️ [Download](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]

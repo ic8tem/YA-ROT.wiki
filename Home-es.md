@@ -33,4 +33,6 @@ Control del rotor de antena con mapa azimutal, de Costantino IC8TEM. Barras comp
 - IU5HIU Simona por las pruebas en Linux y por su ayuda: gracias a ella, YA-ROT tiene la lista de puertos serie que se actualiza sola, el host y el puerto de rotctld en la primera configuración, las opciones de línea de comandos (--help, --version, --view-cfg, --force-setup), el aviso cuando los ajustes no se pueden guardar y la prueba automática con clics reales del ratón.
 
 
+📄 PDF: [Raspberry Pi server](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino / ESP32](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
+
 ⬇️ [Descargar](https://github.com/ic8tem/YA-ROT/releases/latest) · 🇮🇹 [[Italiano|Home]]
