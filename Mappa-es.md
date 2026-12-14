@@ -25,5 +25,7 @@ Ambas se ajustan en **Ajustes › Mapas**: radio, círculos de distancia, cuadr�
 
 
 ![Impostazioni, mappe](immagini/15-impostazioni-mappe.png)
+![Rosa grande](immagini/33-rosa-grande.png)
+![Tema notte](immagini/32-tema-notte.png)
 
 [[Home|Home-es]] · 🇮🇹 [[Italiano|Mappa]]

@@ -25,5 +25,7 @@ Les deux se règlent dans **Paramètres › Cartes** : rayon, cercles de distanc
 
 
 ![Impostazioni, mappe](immagini/15-impostazioni-mappe.png)
+![Rosa grande](immagini/33-rosa-grande.png)
+![Tema notte](immagini/32-tema-notte.png)
 
 [[Home|Home-fr]] · 🇮🇹 [[Italiano|Mappa]]

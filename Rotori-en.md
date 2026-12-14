@@ -41,4 +41,7 @@ The program tells you why:
 Prosistel controllers always read and accept 0…359° and choose the turn in the overlap zone themselves. In Settings › Rotator enter the overlap set in the controller menu: YA-ROT follows the passage through 0, shows the real range (for example 0…450°) and the OVERLAP box. With 0 the strip reminds you to set it.
 
 
+![Parametri del controllore Prosistel](immagini/34-parametri-prosistel.png)
+![Più rotori](immagini/30-piu-rotori.png)
+
 [[Home|Home-en]] · 🇮🇹 [[Italiano|Rotori]]

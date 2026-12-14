@@ -25,5 +25,7 @@ Both configurations are set in **Settings › Maps**: radius, distance circles, 
 
 
 ![Impostazioni, mappe](immagini/15-impostazioni-mappe.png)
+![Rosa grande](immagini/33-rosa-grande.png)
+![Tema notte](immagini/32-tema-notte.png)
 
 [[Home|Home-en]] · 🇮🇹 [[Italiano|Mappa]]

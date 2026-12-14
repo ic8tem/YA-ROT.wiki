@@ -35,4 +35,7 @@ Les protocoles sont réécrits en C# d'après les pilotes [Hamlib](https://githu
 Les contrôleurs Prosistel lisent et acceptent toujours 0…359° et choisissent eux-mêmes le tour dans la zone d'overlap. Dans Réglages › Rotor, indiquez l'overlap réglé dans le menu du contrôleur : YA-ROT suit le passage par 0, affiche le débattement réel (par exemple 0…450°) et le cadre OVERLAP. Avec 0, la bande rappelle de le régler.
 
 
+![Parametri del controllore Prosistel](immagini/34-parametri-prosistel.png)
+![Più rotori](immagini/30-piu-rotori.png)
+
 [[Home|Home-fr]] · 🇮🇹 [[Italiano|Rotori]]

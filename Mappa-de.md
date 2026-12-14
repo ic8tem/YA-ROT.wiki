@@ -25,5 +25,7 @@ Beide werden in **Einstellungen › Karten** eingestellt: Radius, Entfernungskre
 
 
 ![Impostazioni, mappe](immagini/15-impostazioni-mappe.png)
+![Rosa grande](immagini/33-rosa-grande.png)
+![Tema notte](immagini/32-tema-notte.png)
 
 [[Home|Home-de]] · 🇮🇹 [[Italiano|Mappa]]
